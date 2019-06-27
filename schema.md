@@ -28,6 +28,7 @@
 | `created_at`     | datetime   | not null                  |
 | `updated_at`     | datetime   | not null                  |
 
+- index on `type`
 - index on `title`
 - index on `genre`
 
