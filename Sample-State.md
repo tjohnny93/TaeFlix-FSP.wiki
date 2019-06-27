@@ -1,4 +1,6 @@
 ```javascript
+
+{
 entities: {
   users: {
     1: {
@@ -53,6 +55,7 @@ entities: {
       contentId: 2
     }
   }
+}
 }
 
 ```
